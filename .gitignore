@@ -1,0 +1,41 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# CSV files
+*.csv
+
+# Data files - SQL and JSON schemas
+data/**/*.sql
+data/**/*.json
+data/**/*.txt
+
+# Keep data structure but ignore content
+data/input/*
+data/output/*
+data/schemas/*
+download/*
+
+# Allow .gitkeep files
+!.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

@@ -1,0 +1,22 @@
+#!/bin/bash
+# Script d'aide pour WSL (Linux/Mac)
+
+echo "🐧 Aide WSL - Traitement CSV BigQuery"
+echo "======================================"
+echo ""
+echo "📦 Installation des dépendances:"
+echo "  python3 -m venv venv"
+echo "  source venv/bin/activate"
+echo "  pip install -r requirements.txt"
+echo ""
+echo "🚀 Exécution:"
+echo "  source venv/bin/activate"
+echo "  python main.py"
+echo ""
+echo "🔧 Scripts individuels:"
+echo "  python scripts/download.py <file> <url>"
+echo "  python scripts/analyze_types.py <file>"
+echo "  python scripts/generate_schema.py <file> <table>"
+echo ""
+echo "📖 Documentation: GUIDE.md"
+echo ""
